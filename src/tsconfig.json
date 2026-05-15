@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",                        // Modern JS output
+    "lib": ["DOM", "DOM.Iterable", "ES2020"],  // Include browser + ES2020 APIs
+    "allowJs": false,                          // Don’t allow plain .js files
+    "skipLibCheck": true,                      // Skip type checking of node_modules
+    "esModuleInterop": true,                   // Allow default imports from CommonJS
+    "allowSyntheticDefaultImports": true,      // Support default imports for React, etc.
+    "strict": true,                            // Enable strict type checking
+    "forceConsistentCasingInFileNames": true,  // Enforce consistent file casing
+    "module": "ESNext",                        // Use modern module system
+    "moduleResolution": "Node",                // Resolve modules like Node.js
+    "resolveJsonModule": true,                 // Allow importing JSON files
+    "isolatedModules": true,                   // Ensure each file can be transpiled alone
+    "noEmit": true,                            // Don’t output compiled JS (CRA handles bundling)
+    "jsx": "react-jsx"                         // Use the new JSX transform
+  },
+  "include": ["src"],                          // Compile everything in src/
+  "exclude": ["node_modules", "build"]         // Ignore build artifacts
+}

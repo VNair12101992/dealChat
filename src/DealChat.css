@@ -1,0 +1,121 @@
+.deal-chat {
+  max-width: 600px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+.messages-container {
+  border: 1px solid #ccc;
+  padding: 10px;
+  height: 300px;
+  overflow-y: auto;
+  background: #f9f9f9;
+}
+
+.message {
+  margin: 8px 0;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.message-label {
+  font-size: 0.8em;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.message.user {
+  background: #e0f7fa;
+  text-align: right;
+}
+
+.message.bot {
+  background: #fff3e0;
+  text-align: left;
+}
+
+.message.agent {
+  background: #e8f5e9;
+  text-align: left;
+}
+
+.typing-indicator {
+  font-style: italic;
+  color: #555;
+  margin-top: 5px;
+}
+
+.chat-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 6px;
+}
+
+.chat-input button {
+  padding: 6px 12px;
+}
+
+.message-label {
+  font-weight: bold;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.message.user {
+  background: #e0f7fa;
+  text-align: right;
+}
+
+.message.bot {
+  background: #fff3e0;
+  text-align: left;
+}
+
+.message.agent {
+  background: #e8f5e9;
+  text-align: left;
+}
+
+.message-label {
+  font-weight: bold;
+  margin-bottom: 4px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.message.user {
+  background: #e0f7fa;
+  text-align: right;
+}
+
+.message.conflict_officer_assistant {
+  background: #fff3e0;
+  text-align: left;
+}
+
+.message.agent {
+  background: #e8f5e9;
+  text-align: left;
+}
+
+.typing-indicator {
+  font-style: italic;
+  color: #555;
+  margin-top: 5px;
+}
+
+
